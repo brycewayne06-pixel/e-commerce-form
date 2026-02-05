@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>E-Commerce Business Registration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+        }
+        .container {
+            width: 450px;
+            margin: 50px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 6px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+        button {
+            margin-top: 20px;
+            width: 100%;
+            padding: 10px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+
+<body>
+<div class="container">
+    <h2>E-Commerce Business Registration</h2>
+
+    <form>
+        <label>Business Name</label>
+        <input type="text" required>
+
+        <label>Owner Full Name</label>
+        <input type="text" required>
+
+        <label>Email Address</label>
+        <input type="email" required>
+
+        <label>Phone Number</label>
+        <input type="tel" required>
+
+        <label>Business Type</label>
+        <select required>
+            <option value="">--Select--</option>
+            <option>Retail</option>
+            <option>Wholesale</option>
+            <option>Online Store</option>
+            <option>Services</option>
+        </select>
+
+        <label>Country of Origin</label>
+        <select required>
+            <option value="">--Select Country--</option>
+            <option>Kenya</option>
+            <option>Uganda</option>
+            <option>Tanzania</option>
+            <option>Rwanda</option>
+            <option>Nigeria</option>
+            <option>South Africa</option>
+            <option>United States</option>
+            <option>United Kingdom</option>
+            <option>China</option>
+            <option>Other</option>
+        </select>
+
+        <label>Business Description</label>
+        <textarea rows="4"></textarea>
+
+        <button type="submit">Register Business</button>
+    </form>
+</div>
+</body>
+</html>
